@@ -1,0 +1,51 @@
+{
+  "item.wyrmborn.dragon_heart": "Drachenherz",
+  "itemGroup.wyrmborn": "Wyrmborn",
+
+  "key.categories.wyrmborn": "Wyrmborn (Drache)",
+  "key.wyrmborn.toggle_form": "Form wechseln (Mensch/Drache)",
+  "key.wyrmborn.toggle_flight": "Flug ein/aus (Abheben/Landen)",
+  "key.wyrmborn.customize": "Drachen-Editor öffnen",
+
+  "stage.wyrmborn.hatchling": "Schlüpfling",
+  "stage.wyrmborn.juvenile": "Jungdrache",
+  "stage.wyrmborn.adult": "Drache",
+  "stage.wyrmborn.elder": "Urdrache",
+
+  "hud.wyrmborn.title": "Stufe: %s",
+  "hud.wyrmborn.age": "Alter: %s",
+  "hud.wyrmborn.next": "Nächste Stufe (%s) in %s",
+  "hud.wyrmborn.max": "Höchste Stufe erreicht",
+  "hud.wyrmborn.flight": "Flug: [%s] · Turbo: [%s]",
+  "hud.wyrmborn.no_flight": "Noch zu jung zum Fliegen",
+
+  "message.wyrmborn.become_dragon": "Du bist jetzt ein Drache!",
+  "message.wyrmborn.already_dragon": "Du bist bereits ein Drache.",
+  "message.wyrmborn.stage_up": "Du bist gewachsen: %s",
+  "message.wyrmborn.locked": "Dafür brauchst du zuerst ein Drachenherz.",
+  "message.wyrmborn.too_young": "Du bist noch zu jung zum Fliegen.",
+
+  "screen.wyrmborn.customize": "Drachen-Editor",
+  "screen.wyrmborn.part": "Bereich: %s",
+  "screen.wyrmborn.part.body": "Körper",
+  "screen.wyrmborn.part.belly": "Bauch",
+  "screen.wyrmborn.part.membrane": "Flügelhaut",
+  "screen.wyrmborn.part.eyes": "Augen",
+  "screen.wyrmborn.presets": "Vorlagen",
+  "screen.wyrmborn.reset": "Zurücksetzen",
+
+  "preset.wyrmborn.ruby": "Rubin",
+  "preset.wyrmborn.emerald": "Smaragd",
+  "preset.wyrmborn.sapphire": "Saphir",
+  "preset.wyrmborn.gold": "Gold",
+  "preset.wyrmborn.obsidian": "Obsidian",
+  "preset.wyrmborn.snow": "Schnee",
+  "preset.wyrmborn.amethyst": "Amethyst",
+  "preset.wyrmborn.ember": "Glut",
+
+  "command.wyrmborn.become": "Du bist jetzt ein Drache.",
+  "command.wyrmborn.human": "Du bist wieder ein Mensch.",
+  "command.wyrmborn.stage": "Alterstufe gesetzt: %s",
+  "command.wyrmborn.age": "Alter gesetzt: %s Ticks",
+  "command.wyrmborn.unknown_stage": "Unbekannte Stufe. Erlaubt: hatchling, juvenile, adult, elder"
+}

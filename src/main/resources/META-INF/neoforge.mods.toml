@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="wyrmborn"
+version="1.0.0"
+displayName="Wyrmborn"
+description='''
+Spiele als Drache: eigene Drachenspezies mit Alterstufen (Schlüpfling bis Urdrache), echtem Flug
+(nicht Elytra), eigenem Spielermodell mit frei wählbaren Farben sowie Idle-, Flug- und Start-Animationen.
+'''
+
+[[dependencies.wyrmborn]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.wyrmborn]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

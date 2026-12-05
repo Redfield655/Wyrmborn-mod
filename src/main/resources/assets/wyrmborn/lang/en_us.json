@@ -1,0 +1,51 @@
+{
+  "item.wyrmborn.dragon_heart": "Dragon Heart",
+  "itemGroup.wyrmborn": "Wyrmborn",
+
+  "key.categories.wyrmborn": "Wyrmborn (Dragon)",
+  "key.wyrmborn.toggle_form": "Switch form (human/dragon)",
+  "key.wyrmborn.toggle_flight": "Flight on/off (take off/land)",
+  "key.wyrmborn.customize": "Open dragon editor",
+
+  "stage.wyrmborn.hatchling": "Hatchling",
+  "stage.wyrmborn.juvenile": "Juvenile",
+  "stage.wyrmborn.adult": "Adult",
+  "stage.wyrmborn.elder": "Elder",
+
+  "hud.wyrmborn.title": "Stage: %s",
+  "hud.wyrmborn.age": "Age: %s",
+  "hud.wyrmborn.next": "Next stage (%s) in %s",
+  "hud.wyrmborn.max": "Maximum stage reached",
+  "hud.wyrmborn.flight": "Flight: [%s] · Boost: [%s]",
+  "hud.wyrmborn.no_flight": "Too young to fly yet",
+
+  "message.wyrmborn.become_dragon": "You are now a dragon!",
+  "message.wyrmborn.already_dragon": "You are already a dragon.",
+  "message.wyrmborn.stage_up": "You have grown: %s",
+  "message.wyrmborn.locked": "You need a Dragon Heart first.",
+  "message.wyrmborn.too_young": "You are too young to fly yet.",
+
+  "screen.wyrmborn.customize": "Dragon Editor",
+  "screen.wyrmborn.part": "Part: %s",
+  "screen.wyrmborn.part.body": "Body",
+  "screen.wyrmborn.part.belly": "Belly",
+  "screen.wyrmborn.part.membrane": "Wing membrane",
+  "screen.wyrmborn.part.eyes": "Eyes",
+  "screen.wyrmborn.presets": "Presets",
+  "screen.wyrmborn.reset": "Reset",
+
+  "preset.wyrmborn.ruby": "Ruby",
+  "preset.wyrmborn.emerald": "Emerald",
+  "preset.wyrmborn.sapphire": "Sapphire",
+  "preset.wyrmborn.gold": "Gold",
+  "preset.wyrmborn.obsidian": "Obsidian",
+  "preset.wyrmborn.snow": "Snow",
+  "preset.wyrmborn.amethyst": "Amethyst",
+  "preset.wyrmborn.ember": "Ember",
+
+  "command.wyrmborn.become": "You are now a dragon.",
+  "command.wyrmborn.human": "You are human again.",
+  "command.wyrmborn.stage": "Age stage set: %s",
+  "command.wyrmborn.age": "Age set: %s ticks",
+  "command.wyrmborn.unknown_stage": "Unknown stage. Allowed: hatchling, juvenile, adult, elder"
+}
